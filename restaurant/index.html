@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chez Odette – Bistrot de marché à Saint-Aubin</title>
+<meta name="description" content="Bistrot de marché à Saint-Aubin : cuisine maison, ardoise du jour, formule midi à 17 €. Réservation par téléphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Kalam:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Chez Odette",
+  "servesCuisine": "Française, bistrot",
+  "telephone": "+33 5 00 00 00 01",
+  "acceptsReservations": "True",
+  "address": {"@type": "PostalAddress", "streetAddress": "3 place des Halles", "postalCode": "00000", "addressLocality": "Saint-Aubin", "addressCountry": "FR"},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "12:00", "closes": "14:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday","Saturday"], "opens": "19:30", "closes": "22:00"}
+  ],
+  "priceRange": "€€"
+}
+</script>
+<style>
+:root{
+  --vert:#1E4D3A;     /* banquette et façade */
+  --ardoise:#2A302E;
+  --craie:#F2F0E9;
+  --laiton:#B08D57;
+  --tomate:#C2412D;
+  --papier:#FFFEFA;
+  --encre:#23201C;
+  --gris:#615C55;
+  --titre:"Bricolage Grotesque", system-ui, sans-serif;
+  --main:"Kalam", "Comic Sans MS", cursive;
+  --texte:"Source Sans 3", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-bottom:84px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.plat div span:last-child,.formule h3,.infos td,.ardoise .prix{font-variant-numeric:tabular-nums}
+.plat div span:last-child{white-space:nowrap}
+.evitement{position:absolute;left:12px;top:-60px;background:var(--laiton);color:var(--ardoise);padding:10px 16px;font-weight:600;z-index:20;text-decoration:none}
+.evitement:focus{top:12px}
+.precision{color:var(--gris);font-size:.9rem;margin:-20px 0 30px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--texte);font-size:1.0625rem;line-height:1.6;color:var(--encre);background:var(--papier);padding-bottom:72px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laiton);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+header.haut{background:var(--vert);color:var(--craie)}
+header.haut .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+.logo{font-family:var(--titre);font-weight:800;font-size:1.5rem;text-decoration:none;letter-spacing:-.01em}
+header.haut nav{display:none;gap:24px}
+header.haut nav a{text-decoration:none;font-weight:600}
+@media(min-width:820px){header.haut nav{display:flex}}
+
+/* ---- Hero : l'ardoise ---- */
+.hero{background:var(--vert);color:var(--craie);padding:24px 0 72px}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1fr 1.05fr}}
+.hero h1{font-family:var(--titre);font-weight:800;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;margin:0 0 18px;letter-spacing:-.02em}
+.hero p{margin:0 0 26px;max-width:40ch;color:#D7E2DA;font-size:1.15rem}
+.boutons{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--tomate);color:#fff}
+.btn:hover{background:#A93524}
+.btn.clair{background:transparent;color:var(--craie);box-shadow:inset 0 0 0 2px var(--craie)}
+
+.ardoise{background:var(--ardoise);color:var(--craie);font-family:var(--main);padding:30px 30px 34px;border:14px solid #6B4A2B;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(-1.2deg);background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:5px 5px}
+.ardoise h2{font-family:var(--main);font-weight:700;font-size:1.9rem;margin:0 0 4px;text-align:center}
+.ardoise .date{text-align:center;margin:0 0 18px;opacity:.75}
+.ardoise dl{margin:0;display:grid;gap:14px}
+.ardoise dt{font-size:.95rem;opacity:.7}
+.ardoise dd{margin:0;font-size:1.35rem;line-height:1.3}
+.ardoise .prix{display:block;margin-top:20px;padding-top:14px;border-top:2px dashed rgba(242,240,233,.4);text-align:center;font-size:1.25rem}
+
+/* ---- Sections ---- */
+section{padding:76px 0}
+h2.t{font-family:var(--titre);font-weight:800;font-size:clamp(2rem,5vw,2.8rem);line-height:1.05;margin:0 0 10px;color:var(--vert);letter-spacing:-.015em}
+.intro{color:var(--gris);max-width:60ch;margin:0 0 40px}
+
+.carte{display:grid;gap:44px}
+@media(min-width:900px){.carte{grid-template-columns:repeat(3,1fr)}}
+.carte h3{font-family:var(--titre);font-weight:500;font-size:1.35rem;margin:0 0 6px;padding-bottom:8px;border-bottom:2px solid var(--vert)}
+.plat{padding:14px 0;border-bottom:1px solid #E8E3D8}
+.plat div{display:flex;justify-content:space-between;gap:16px;font-weight:600}
+.plat p{margin:4px 0 0;color:var(--gris);font-size:.95rem}
+.vg{color:var(--vert);font-size:.85rem;font-weight:600;margin-left:6px}
+
+.formules{background:var(--craie)}
+.formules .wrap{display:grid;gap:24px}
+@media(min-width:820px){.formules .wrap{grid-template-columns:1fr 1fr 1fr}}
+.formule{background:var(--papier);padding:26px;border-top:5px solid var(--laiton)}
+.formule h3{font-family:var(--titre);font-weight:800;font-size:2.4rem;margin:0;color:var(--vert)}
+.formule p{margin:6px 0 0}
+.formule small{color:var(--gris)}
+
+.avis{display:grid;gap:22px}
+@media(min-width:820px){.avis{grid-template-columns:repeat(3,1fr)}}
+.avis blockquote{margin:0;font-size:1.1rem}
+.avis blockquote p{margin:0 0 10px}
+.avis footer{color:var(--gris);font-size:.92rem}
+.note{font-family:var(--titre);font-weight:800;font-size:1.25rem;color:var(--tomate);margin:0 0 30px}
+
+.infos{background:var(--ardoise);color:var(--craie)}
+.infos h2.t{color:var(--craie)}
+.infos .wrap{display:grid;gap:40px}
+@media(min-width:820px){.infos .wrap{grid-template-columns:1fr 1fr}}
+.infos address{font-style:normal;font-size:1.2rem;margin:0 0 16px}
+.infos table{border-collapse:collapse;width:100%}
+.infos td{padding:9px 0;border-bottom:1px solid rgba(242,240,233,.15);vertical-align:top}
+.infos td:last-child{text-align:right}
+.infos tr.aujourdhui td{color:#F4C987;font-weight:600}
+.infos tr.aujourdhui td:first-child::after{content:" (aujourd’hui)";font-weight:400}
+.infos .btn{margin-top:6px}
+
+footer.pied{background:#1B201E;color:#AEB7B1;padding:32px 0;font-size:.92rem}
+footer.pied .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer.pied a{color:#fff}
+
+.actions{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.4fr 1fr 1fr;background:var(--papier);border-top:1px solid #DDD6C8;z-index:10;box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+.actions a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px 6px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--vert)}
+.actions a.res{background:var(--tomate);color:#fff}
+.actions svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+@media(min-width:820px){.actions{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="haut">
+  <div class="wrap">
+    <a class="logo" href="#">Chez Odette</a>
+    <nav aria-label="Menu principal">
+      <a href="#carte">La carte</a>
+      <a href="#formules">Formules</a>
+      <a href="#infos">Horaires et accès</a>
+      <a href="tel:+33500000001">05 00 00 00 01</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Bistrot de marché, place des Halles.</h1>
+      <p>Une cuisine maison qui change avec le marché du matin. Le midi en semaine, le soir du jeudi au samedi.</p>
+      <div class="boutons">
+        <a class="btn" href="tel:+33500000001">Réserver une table</a>
+        <a class="btn clair" href="#carte">Voir la carte</a>
+      </div>
+    </div>
+    <div class="ardoise" aria-labelledby="ardoise-titre">
+      <h2 id="ardoise-titre">L’ardoise du jour</h2>
+      <p class="date" id="date">Ce midi</p>
+      <dl id="menu-jour">
+        <div><dt>Entrée</dt><dd>Velouté de potimarron, crème au lard fumé</dd></div>
+        <div><dt>Plat</dt><dd>Joue de bœuf braisée au vin rouge, purée maison</dd></div>
+        <div><dt>Dessert</dt><dd>Riz au lait vanillé, caramel beurre salé</dd></div>
+      </dl>
+      <span class="prix">Entrée + plat + dessert : 17 €</span>
+    </div>
+  </div>
+</section>
+
+  <section id="carte">
+    <div class="wrap">
+      <h2 class="t">La carte</h2>
+      <p class="intro">Produits frais, fournisseurs du coin, tout est préparé sur place. La carte change à chaque saison.</p>
+      <div class="carte">
+        <div>
+          <h3>Entrées</h3>
+          <div class="plat"><div><span>Œuf parfait, champignons des bois</span><span>9 €</span></div><p>Crème de parmesan, noisettes torréfiées</p></div>
+          <div class="plat"><div><span>Terrine de campagne maison</span><span>8 €</span></div><p>Pickles d’oignons rouges, pain de la boulangerie voisine</p></div>
+          <div class="plat"><div><span>Poireaux vinaigrette<span class="vg">végétarien</span></span><span>7 €</span></div><p>Œuf mimosa, moutarde à l’ancienne</p></div>
+        </div>
+        <div>
+          <h3>Plats</h3>
+          <div class="plat"><div><span>Joue de bœuf braisée</span><span>19 €</span></div><p>Sept heures au four, purée de pommes de terre au beurre</p></div>
+          <div class="plat"><div><span>Poisson de la criée</span><span>21 €</span></div><p>Selon l’arrivage, beurre blanc, légumes du marché</p></div>
+          <div class="plat"><div><span>Risotto de petit épeautre<span class="vg">végétarien</span></span><span>16 €</span></div><p>Courge rôtie, sauge, comté 18 mois</p></div>
+        </div>
+        <div>
+          <h3>Desserts</h3>
+          <div class="plat"><div><span>Riz au lait d’Odette</span><span>7 €</span></div><p>Caramel beurre salé, la recette de la maison</p></div>
+          <div class="plat"><div><span>Tarte fine aux pommes</span><span>8 €</span></div><p>Cuite à la commande, glace vanille</p></div>
+          <div class="plat"><div><span>Assiette de fromages affinés</span><span>9 €</span></div><p>Trois fromages de la fromagerie des Halles</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="formules" id="formules">
+    <div class="wrap">
+      <div class="formule"><h3>14 €</h3><p>Plat du jour + café</p><small>Midi en semaine</small></div>
+      <div class="formule"><h3>17 €</h3><p>Entrée + plat + dessert de l’ardoise</p><small>Midi en semaine</small></div>
+      <div class="formule"><h3>32 €</h3><p>Menu du soir, trois plats à la carte</p><small>Jeudi, vendredi, samedi soir</small></div>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="wrap">
+      <h2 class="t">Ils sont revenus</h2>
+      <p class="note">4,7 sur 5 sur Google, 486 avis</p>
+      <p class="precision">Note et avis d’exemple : sur le site du client, ce sont ses vrais avis Google.</p>
+      <div class="avis">
+        <blockquote><p>« La joue de bœuf fond dans la bouche. Accueil chaleureux, prix très honnêtes pour la qualité. »</p><footer>Julien R.</footer></blockquote>
+        <blockquote><p>« Notre cantine du midi. L’ardoise change tous les jours et on n’a jamais été déçus. »</p><footer>Sophie et Marc</footer></blockquote>
+        <blockquote><p>« Pensez à réserver le vendredi soir, c’est vite complet. Le riz au lait vaut le déplacement. »</p><footer>Amélie T.</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <div>
+        <h2 class="t">Nous trouver</h2>
+        <address>3 place des Halles<br>00000 Saint-Aubin</address>
+        <p>32 couverts et une terrasse aux beaux jours. Parking des Halles à 50 m. Salle accessible en fauteuil roulant.</p>
+        <a class="btn" href="tel:+33500000001">Réserver au 05 00 00 00 01</a>
+      </div>
+      <div>
+        <h2 class="t">Horaires</h2>
+        <table id="horaires">
+          <tr data-j="1"><td>Lundi</td><td>Fermé</td></tr>
+          <tr data-j="2"><td>Mardi</td><td>12h – 14h</td></tr>
+          <tr data-j="3"><td>Mercredi</td><td>12h – 14h</td></tr>
+          <tr data-j="4"><td>Jeudi</td><td>12h – 14h, 19h30 – 22h</td></tr>
+          <tr data-j="5"><td>Vendredi</td><td>12h – 14h, 19h30 – 22h</td></tr>
+          <tr data-j="6"><td>Samedi</td><td>12h – 14h, 19h30 – 22h</td></tr>
+          <tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <span>© Chez Odette, Saint-Aubin</span>
+    <span><a href="mentions-legales.html">Mentions légales et confidentialité</a></span>
+    <span style="font-style:italic">Site de démonstration, commerce fictif</span>
+  </div>
+</footer>
+
+<nav class="actions" aria-label="Actions rapides">
+  <a class="res" href="tel:+33500000001"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Réserver</a>
+  <a href="#carte"><svg viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg>Carte</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=3+place+des+Halles+Saint-Aubin" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Accès</a>
+</nav>
+
+<script>
+const jours = ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"];
+const mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const d = new Date();
+document.getElementById("date").textContent = `${jours[d.getDay()][0].toUpperCase()+jours[d.getDay()].slice(1)} ${d.getDate()} ${mois[d.getMonth()]}`;
+document.querySelector(`#horaires tr[data-j="${d.getDay()}"]`)?.classList.add("aujourdhui");
+</script>
+</body>
+</html>

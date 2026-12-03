@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boulangerie Ernest – Pain au levain et viennoiseries à Saint-Aubin</title>
+<meta name="description" content="Boulangerie artisanale à Saint-Aubin : pains au levain, viennoiseries pur beurre, gâteaux sur commande. Ouvert du mardi au dimanche dès 6h30.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Boulangerie Ernest",
+  "telephone": "+33 5 00 00 00 00",
+  "address": {"@type": "PostalAddress", "streetAddress": "14 rue du Four", "postalCode": "00000", "addressLocality": "Saint-Aubin", "addressCountry": "FR"},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "06:30", "closes": "19:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "13:00"}
+  ],
+  "priceRange": "€"
+}
+</script>
+<style>
+:root{
+  --bleu:#1F3A5F;      /* devanture peinte */
+  --bleu-fonce:#152A45;
+  --or:#C9A227;        /* lettrage doré */
+  --farine:#FBFAF7;
+  --croute:#8A4B22;
+  --encre:#1D1D1B;
+  --gris:#5E5A55;
+  --serif:"Young Serif", Georgia, serif;
+  --sans:"Work Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-bottom:84px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3{text-wrap:balance}
+p,blockquote p{text-wrap:pretty}
+.liste em,td,.pastille{font-variant-numeric:tabular-nums}
+.evitement{position:absolute;left:12px;top:-60px;background:var(--or);color:var(--bleu-fonce);padding:10px 16px;font-weight:600;z-index:20;text-decoration:none}
+.evitement:focus{top:12px}
+.precision{color:var(--gris);font-size:.9rem;margin:-18px 0 28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--encre);background:var(--farine);padding-bottom:72px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ---- Devanture (hero) ---- */
+.devanture{background:var(--bleu);color:var(--farine);padding:28px 0 0;position:relative;overflow:hidden}
+.devanture::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(255,255,255,.04) 118px 120px);pointer-events:none}
+.bandeau{display:flex;justify-content:space-between;align-items:center;font-size:.95rem}
+.bandeau a{text-decoration:none;font-weight:500}
+.enseigne{text-align:center;padding:56px 0 40px;border-bottom:3px double var(--or)}
+.enseigne small{display:block;font-family:var(--serif);color:var(--or);font-size:1.15rem;letter-spacing:.04em;margin-bottom:6px}
+.enseigne h1{font-family:var(--serif);font-weight:400;color:var(--or);font-size:clamp(3rem,13vw,7.5rem);line-height:.95;margin:0;text-shadow:0 2px 0 var(--bleu-fonce)}
+.enseigne p{margin:18px auto 0;max-width:34ch;font-size:1.15rem;color:#E9E4D8}
+.statut{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;align-items:center;padding:22px 0 30px}
+.pastille{display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.pastille i{width:12px;height:12px;border-radius:50%;background:#7BC47F;box-shadow:0 0 0 4px rgba(123,196,127,.25)}
+.pastille.ferme i{background:#E07A5F;box-shadow:0 0 0 4px rgba(224,122,95,.25)}
+.btn{display:inline-block;background:#DDB743;color:var(--bleu-fonce);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:4px}
+.btn:hover{background:#E6C35A}
+.btn.ligne{background:transparent;color:var(--farine);box-shadow:inset 0 0 0 2px var(--or)}
+
+/* ---- Sections ---- */
+section{padding:72px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,2.75rem);line-height:1.1;margin:0 0 12px;color:var(--bleu)}
+.intro{color:var(--gris);max-width:60ch;margin:0 0 36px}
+
+.vitrine{display:grid;gap:48px}
+@media(min-width:820px){.vitrine{grid-template-columns:1fr 1fr}}
+.vitrine h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0 0 8px;color:var(--croute)}
+.liste{list-style:none;margin:0;padding:0}
+.liste li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 0;border-bottom:1px dotted #CFC7B8}
+.liste b{font-weight:600}
+.liste span{grid-column:1;color:var(--gris);font-size:.95rem}
+.liste em{grid-row:1;grid-column:2;font-style:normal;font-weight:600;white-space:nowrap}
+
+.commande{background:var(--croute);color:var(--farine)}
+.commande h2{color:var(--farine)}
+.commande .wrap{display:grid;gap:28px;align-items:center}
+@media(min-width:820px){.commande .wrap{grid-template-columns:1.4fr 1fr}}
+.commande p{margin:0;max-width:52ch;color:#F3E6DA}
+.commande .btn{background:var(--farine);color:var(--croute)}
+
+.avis{display:grid;gap:20px}
+@media(min-width:820px){.avis{grid-template-columns:repeat(3,1fr)}}
+blockquote{margin:0;padding:22px;background:#fff;border-left:4px solid var(--or)}
+blockquote p{margin:0 0 12px;font-family:var(--serif);font-size:1.1rem;line-height:1.5}
+blockquote footer{color:var(--gris);font-size:.9rem}
+.note{font-weight:600;color:var(--bleu);margin:0 0 28px}
+
+.infos{display:grid;gap:40px}
+@media(min-width:820px){.infos{grid-template-columns:1fr 1fr}}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 0;border-bottom:1px solid #E6E0D4}
+td:last-child{text-align:right;font-weight:500}
+tr.aujourdhui td{color:var(--bleu);font-weight:600;background:#F1EDE3}
+tr.aujourdhui td:first-child::after{content:" (aujourd’hui)";font-weight:400}
+address{font-style:normal;font-size:1.15rem;margin-bottom:18px}
+
+footer.pied{background:var(--bleu-fonce);color:#C9D3E0;padding:36px 0;font-size:.92rem}
+footer.pied .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer.pied a{color:#fff}
+.demo{font-style:italic}
+
+/* ---- Barre d'actions mobile ---- */
+.actions{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--bleu-fonce);border-top:2px solid var(--or);z-index:10}
+.actions a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px 12px;color:var(--farine);text-decoration:none;font-size:.82rem;font-weight:600}
+.actions svg{width:22px;height:22px;stroke:var(--or);fill:none;stroke-width:2}
+@media(min-width:820px){.actions{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<a class="evitement" href="#pains">Aller au contenu</a>
+
+<header class="devanture">
+  <div class="wrap">
+    <div class="bandeau">
+      <span>14 rue du Four, Saint-Aubin</span>
+      <a href="tel:+33500000000">05 00 00 00 00</a>
+    </div>
+    <div class="enseigne">
+      <small>Boulangerie et pâtisserie depuis 1987</small>
+      <h1>Ernest</h1>
+      <p>Pains au levain cuits sur sole, viennoiseries pur beurre, tout fait ici chaque matin.</p>
+    </div>
+    <div class="statut">
+      <span class="pastille" id="statut"><i></i><span>Horaires du jour</span></span>
+      <a class="btn" href="tel:+33500000000">Appeler la boutique</a>
+      <a class="btn ligne" href="#infos">Venir à la boulangerie</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="pains">
+    <div class="wrap">
+      <h2>Sur nos étagères</h2>
+      <p class="intro">Farines bio d’un moulin à 30 km, levain entretenu depuis l’ouverture. Les prix sont ceux affichés en boutique.</p>
+      <div class="vitrine">
+        <div>
+          <h3>Les pains</h3>
+          <ul class="liste">
+            <li><b>Baguette tradition</b><em>1,30 €</em><span>Croûte fine, mie alvéolée, 24 h de fermentation</span></li>
+            <li><b>Pain de campagne au levain</b><em>4,20 €</em><span>Le 800 g, se garde quatre jours</span></li>
+            <li><b>Pain aux céréales</b><em>3,60 €</em><span>Lin, tournesol, sésame, millet</span></li>
+            <li><b>Seigle et noix</b><em>4,80 €</em><span>Vendredi et samedi uniquement</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Viennoiseries et pâtisseries</h3>
+          <ul class="liste">
+            <li><b>Croissant pur beurre</b><em>1,20 €</em><span>Beurre AOP Charentes-Poitou</span></li>
+            <li><b>Pain au chocolat</b><em>1,30 €</em><span>Deux barres de chocolat noir 64 %</span></li>
+            <li><b>Flan pâtissier</b><em>3,20 €</em><span>La part, vanille de Madagascar</span></li>
+            <li><b>Tarte du moment</b><em>3,50 €</em><span>Selon les fruits du marché</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="commande" id="commande">
+    <div class="wrap">
+      <div>
+        <h2>Un gâteau pour samedi ?</h2>
+        <p>Anniversaires, communions, entremets pour 6 à 30 personnes. Commandez au moins 48 h à l’avance, par téléphone ou en boutique : on règle les détails ensemble.</p>
+      </div>
+      <div><a class="btn" href="tel:+33500000000">Commander par téléphone</a></div>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="wrap">
+      <h2>Ce qu’en disent les clients</h2>
+      <p class="note">4,8 sur 5 sur Google, 312 avis</p>
+      <p class="precision">Note et avis d’exemple : sur le site du client, ce sont ses vrais avis Google.</p>
+      <div class="avis">
+        <blockquote><p>La meilleure tradition du quartier, et de loin. Toujours croustillante même en fin de journée.</p><footer>Claire M., il y a 2 semaines</footer></blockquote>
+        <blockquote><p>Commandé un fraisier pour 12 personnes, parfait et livré à l’heure. L’équipe est adorable.</p><footer>Karim B., il y a 1 mois</footer></blockquote>
+        <blockquote><p>Le pain de campagne tient toute la semaine. On fait le détour exprès le samedi.</p><footer>Hélène D., il y a 3 mois</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="infos">
+    <div class="wrap infos">
+      <div>
+        <h2>Nous trouver</h2>
+        <address>14 rue du Four<br>00000 Saint-Aubin</address>
+        <p>Face à la place du marché. Stationnement gratuit 20 minutes devant la boutique.</p>
+        <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=14+rue+du+Four+Saint-Aubin" rel="noopener">Ouvrir l’itinéraire</a></p>
+      </div>
+      <div>
+        <h2>Horaires</h2>
+        <table id="horaires">
+          <tr data-j="2"><td>Mardi</td><td>6h30 – 19h30</td></tr>
+          <tr data-j="3"><td>Mercredi</td><td>6h30 – 19h30</td></tr>
+          <tr data-j="4"><td>Jeudi</td><td>6h30 – 19h30</td></tr>
+          <tr data-j="5"><td>Vendredi</td><td>6h30 – 19h30</td></tr>
+          <tr data-j="6"><td>Samedi</td><td>6h30 – 19h30</td></tr>
+          <tr data-j="0"><td>Dimanche</td><td>7h00 – 13h00</td></tr>
+          <tr data-j="1"><td>Lundi</td><td>Fermé</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <span>© Boulangerie Ernest, 05 00 00 00 00</span>
+    <span><a href="mentions-legales.html">Mentions légales et confidentialité</a></span>
+    <span class="demo">Site de démonstration, commerce fictif</span>
+  </div>
+</footer>
+
+<nav class="actions" aria-label="Actions rapides">
+  <a href="tel:+33500000000"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=14+rue+du+Four+Saint-Aubin" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Itinéraire</a>
+  <a href="#commande"><svg viewBox="0 0 24 24"><path d="M4 11h16v9H4zM6 11V8m4 3V8m4 3V8m4 3V8M12 4v1"/></svg>Gâteau</a>
+</nav>
+
+<script>
+// Horaires : [ouverture, fermeture] en minutes, par jour (0 = dimanche)
+const H = {0:[420,780],1:null,2:[390,1170],3:[390,1170],4:[390,1170],5:[390,1170],6:[390,1170]};
+const fmt = m => `${Math.floor(m/60)}h${String(m%60).padStart(2,"0")}`;
+const now = new Date(), j = now.getDay(), min = now.getHours()*60 + now.getMinutes();
+const el = document.getElementById("statut"), txt = el.querySelector("span");
+const h = H[j];
+if (h && min >= h[0] && min < h[1]) { txt.textContent = `Ouvert jusqu’à ${fmt(h[1])}`; }
+else {
+  el.classList.add("ferme");
+  let k = j, d = 0, next;
+  if (h && min < h[0]) next = `aujourd’hui à ${fmt(h[0])}`;
+  else { do { k = (k+1)%7; d++; } while(!H[k]); next = (d===1 ? "demain" : ["dimanche","lundi","mardi","mercredi","jeudi","vendredi","samedi"][k]) + ` à ${fmt(H[k][0])}`; }
+  txt.textContent = `Fermé, ouvre ${next}`;
+}
+document.querySelector(`#horaires tr[data-j="${j}"]`)?.classList.add("aujourdhui");
+</script>
+</body>
+</html>

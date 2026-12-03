@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Lune – Salon de coiffure à Saint-Aubin</title>
+<meta name="description" content="Salon de coiffure femmes, hommes et enfants à Saint-Aubin : coupes, couleurs végétales, balayages. Prenez rendez-vous en ligne 24h/24.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Atelier Lune",
+  "telephone": "+33 5 00 00 00 02",
+  "address": {"@type": "PostalAddress", "streetAddress": "27 avenue des Tilleuls", "postalCode": "00000", "addressLocality": "Saint-Aubin", "addressCountry": "FR"},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Friday"], "opens": "09:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "10:00", "closes": "20:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "17:00"}
+  ],
+  "priceRange": "€€"
+}
+</script>
+<style>
+:root{
+  --petrole:#0F4C5C;
+  --petrole-fonce:#0A3540;
+  --rose:#EBCFC8;      /* rose minéral */
+  --rose-clair:#F7ECE8;
+  --moutarde:#D9A441;
+  --blanc:#FFFFFF;
+  --encre:#1C2426;
+  --gris:#5B6466;
+  --display:"Instrument Serif", Georgia, serif;
+  --sans:"Manrope", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-bottom:90px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.presta span,td{font-variant-numeric:tabular-nums}
+.evitement{position:absolute;left:12px;top:-60px;background:var(--petrole);color:#fff;padding:10px 16px;font-weight:700;z-index:20;text-decoration:none}
+.evitement:focus{top:12px}
+.precision{color:var(--gris);font-size:.9rem;margin:-20px 0 30px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--encre);background:var(--blanc);padding-bottom:76px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--moutarde);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+header.haut .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.logo{font-family:var(--display);font-size:1.7rem;text-decoration:none;color:var(--petrole)}
+header.haut nav{display:none;gap:26px;align-items:center;font-weight:500}
+header.haut nav a{text-decoration:none}
+@media(min-width:860px){header.haut nav{display:flex}}
+
+.btn{display:inline-block;background:var(--petrole);color:var(--blanc);text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--petrole-fonce)}
+.btn.rose{background:var(--rose);color:var(--petrole-fonce)}
+.btn.rose:hover{background:#E2BDB4}
+.btn.petit{padding:10px 18px}
+
+/* ---- Hero : le nom en grand ---- */
+.hero{background:var(--rose-clair);overflow:hidden;padding:0}
+.hero .wrap{padding-top:40px;padding-bottom:64px;position:relative}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(5rem,24vw,15rem);line-height:.8;margin:0;color:var(--petrole);letter-spacing:-.03em}
+.hero h1 em{display:block;padding-left:.55em}
+.hero .accroche{display:grid;gap:26px;margin-top:34px;align-items:end}
+@media(min-width:860px){.hero .accroche{grid-template-columns:1.2fr 1fr}}
+.hero p{margin:0;font-size:1.2rem;max-width:38ch}
+.dispo{background:var(--blanc);padding:20px 22px;border-radius:18px}
+.dispo strong{display:block;font-size:1.05rem}
+.dispo span{color:var(--gris);display:block;margin:2px 0 14px}
+.lune{position:absolute;right:-40px;top:40px;width:min(42vw,380px);aspect-ratio:1;border-radius:50%;background:var(--rose);z-index:0;pointer-events:none}
+.lune::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--rose-clair);transform:translate(26%,-10%)}
+.hero h1,.hero .accroche{position:relative;z-index:1}
+
+/* ---- Sections ---- */
+section{padding:80px 0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1;margin:0 0 12px;color:var(--petrole)}
+.intro{color:var(--gris);max-width:58ch;margin:0 0 40px}
+
+.tarifs{display:grid;gap:40px 56px}
+@media(min-width:860px){.tarifs{grid-template-columns:1fr 1fr}}
+.tarifs h3{font-family:var(--display);font-style:italic;font-weight:400;font-size:1.9rem;margin:0 0 4px}
+.presta{display:flex;align-items:baseline;gap:10px;padding:12px 0}
+.presta b{font-weight:500}
+.presta i{flex:1;border-bottom:1px dotted #B9C2C4;transform:translateY(-4px)}
+.presta span{font-weight:700;white-space:nowrap}
+.presta small{display:block;color:var(--gris);font-size:.88rem}
+.mention{color:var(--gris);font-size:.92rem;margin-top:26px}
+
+.equipe{background:var(--petrole);color:var(--rose-clair)}
+.equipe h2{color:var(--rose)}
+.equipe .intro{color:#C4D6DA}
+.membres{display:grid;gap:28px}
+@media(min-width:760px){.membres{grid-template-columns:repeat(3,1fr)}}
+.membre{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.mono{width:76px;height:76px;border-radius:50%;background:var(--rose);color:var(--petrole-fonce);display:grid;place-items:center;font-family:var(--display);font-size:2.2rem}
+.membre h3{margin:0;font-size:1.15rem}
+.membre p{margin:2px 0 0;color:#C4D6DA;font-size:.95rem}
+
+.avis{display:grid;gap:24px}
+@media(min-width:860px){.avis{grid-template-columns:repeat(3,1fr)}}
+.avis blockquote{margin:0;padding:26px;background:var(--rose-clair);border-radius:18px}
+.avis blockquote p{margin:0 0 12px;font-family:var(--display);font-size:1.4rem;line-height:1.3}
+.avis footer{color:var(--gris);font-size:.92rem}
+.note{font-weight:700;color:var(--petrole);margin:0 0 30px}
+
+.infos .wrap{display:grid;gap:44px}
+@media(min-width:860px){.infos .wrap{grid-template-columns:1fr 1fr}}
+address{font-style:normal;font-size:1.2rem;margin-bottom:16px}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 0;border-bottom:1px solid #E3E8E9}
+td:last-child{text-align:right;font-weight:500}
+tr.aujourdhui td{color:var(--petrole);font-weight:700}
+tr.aujourdhui td:first-child::after{content:" (aujourd’hui)";font-weight:400}
+
+footer.pied{background:var(--petrole-fonce);color:#AFC6CB;padding:32px 0;font-size:.92rem}
+footer.pied .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer.pied a{color:#fff}
+
+/* ---- Fenêtre de réservation (démo) ---- */
+dialog{border:0;border-radius:20px;padding:28px;max-width:420px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(10,53,64,.55)}
+dialog h2{font-size:2.2rem}
+dialog p{color:var(--gris)}
+dialog .ligne{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+.actions{position:fixed;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:auto 1fr;gap:10px;z-index:10}
+.actions a,.actions button{box-shadow:0 8px 20px rgba(10,53,64,.25)}
+.actions .appel{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--blanc);color:var(--petrole)}
+.actions svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+@media(min-width:860px){.actions{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="haut">
+  <div class="wrap">
+    <a class="logo" href="#">Atelier Lune</a>
+    <nav aria-label="Menu principal">
+      <a href="#tarifs">Prestations</a>
+      <a href="#equipe">L’équipe</a>
+      <a href="#infos">Infos pratiques</a>
+      <button class="btn petit" data-rdv>Prendre rendez-vous</button>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <div class="wrap">
+    <div class="lune" aria-hidden="true"></div>
+    <h1>Atelier<em>Lune</em></h1>
+    <div class="accroche">
+      <p>Coupes, couleurs végétales et balayages à Saint-Aubin. On prend le temps de vous écouter avant de toucher aux ciseaux.</p>
+      <div class="dispo">
+        <strong id="statut">Salon ouvert du mardi au samedi</strong>
+        <span>Réservation en ligne 24h/24, confirmation immédiate</span>
+        <button class="btn" data-rdv>Prendre rendez-vous</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="tarifs">
+    <div class="wrap">
+      <h2>Prestations et tarifs</h2>
+      <p class="intro">Shampoing et coiffage compris dans toutes les coupes. Les prix indiqués sont ceux pour cheveux courts à mi-longs.</p>
+      <div class="tarifs">
+        <div>
+          <h3>Coupes</h3>
+          <div class="presta"><b>Coupe femme<small>Diagnostic, shampoing, coupe, brushing</small></b><i></i><span>48 €</span></div>
+          <div class="presta"><b>Coupe homme<small>Avec finitions tondeuse et nuque</small></b><i></i><span>26 €</span></div>
+          <div class="presta"><b>Taille de barbe<small>Contours au rasoir</small></b><i></i><span>15 €</span></div>
+          <div class="presta"><b>Coupe enfant<small>Moins de 12 ans</small></b><i></i><span>18 €</span></div>
+        </div>
+        <div>
+          <h3>Couleurs</h3>
+          <div class="presta"><b>Couleur végétale<small>Pigments naturels, sans ammoniaque</small></b><i></i><span>dès 55 €</span></div>
+          <div class="presta"><b>Balayage<small>Effet soleil, patine incluse</small></b><i></i><span>dès 85 €</span></div>
+          <div class="presta"><b>Gloss et soin profond<small>Brillance et nutrition</small></b><i></i><span>32 €</span></div>
+          <div class="presta"><b>Chignon et coiffure d’événement<small>Mariage, soirée, essai conseillé</small></b><i></i><span>dès 60 €</span></div>
+        </div>
+      </div>
+      <p class="mention">Supplément cheveux longs : à partir de 10 €. Le tarif exact vous est confirmé avant la prestation.</p>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="wrap">
+      <h2>L’équipe</h2>
+      <p class="intro">Choisissez votre coiffeuse ou coiffeur au moment de réserver.</p>
+      <div class="membres">
+        <div class="membre"><div class="mono" aria-hidden="true">M</div><div><h3>Maëlle</h3><p>Fondatrice, spécialiste couleur et balayage</p></div></div>
+        <div class="membre"><div class="mono" aria-hidden="true">Y</div><div><h3>Yanis</h3><p>Coupes hommes, dégradés et barbe</p></div></div>
+        <div class="membre"><div class="mono" aria-hidden="true">L</div><div><h3>Léa</h3><p>Coupes femmes, chignons et coiffures de mariage</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avis">
+    <div class="wrap">
+      <h2>Vos avis</h2>
+      <p class="note">4,9 sur 5 sur Google, 207 avis</p>
+      <p class="precision">Note et avis d’exemple : sur le site du client, ce sont ses vrais avis Google.</p>
+      <div class="avis">
+        <blockquote><p>Enfin un balayage naturel, exactement ce que j’avais montré en photo.</p><footer>Inès, cliente depuis 2 ans</footer></blockquote>
+        <blockquote><p>Yanis prend vraiment le temps. Meilleur dégradé que j’aie eu depuis longtemps.</p><footer>Thomas G.</footer></blockquote>
+        <blockquote><p>Réservation en ligne en deux minutes, salon calme et équipe adorable avec mon fils.</p><footer>Nadia K.</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos" id="infos">
+    <div class="wrap">
+      <div>
+        <h2>Infos pratiques</h2>
+        <address>27 avenue des Tilleuls<br>00000 Saint-Aubin</address>
+        <p>Arrêt de bus « Tilleuls » devant le salon. Places de stationnement dans la rue.</p>
+        <p><a class="btn rose" href="https://www.google.com/maps/search/?api=1&query=27+avenue+des+Tilleuls+Saint-Aubin" rel="noopener">Ouvrir l’itinéraire</a></p>
+        <p>Une question ? <a href="tel:+33500000002">05 00 00 00 02</a></p>
+      </div>
+      <div>
+        <h2>Horaires</h2>
+        <table id="horaires">
+          <tr data-j="1"><td>Lundi</td><td>Fermé</td></tr>
+          <tr data-j="2"><td>Mardi</td><td>9h – 19h</td></tr>
+          <tr data-j="3"><td>Mercredi</td><td>9h – 19h</td></tr>
+          <tr data-j="4"><td>Jeudi</td><td>10h – 20h30</td></tr>
+          <tr data-j="5"><td>Vendredi</td><td>9h – 19h</td></tr>
+          <tr data-j="6"><td>Samedi</td><td>8h30 – 17h</td></tr>
+          <tr data-j="0"><td>Dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <span>© Atelier Lune, Saint-Aubin</span>
+    <span><a href="mentions-legales.html">Mentions légales et confidentialité</a></span>
+    <span style="font-style:italic">Site de démonstration, commerce fictif</span>
+  </div>
+</footer>
+
+<div class="actions">
+  <a class="appel" href="tel:+33500000002" aria-label="Appeler le salon"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+  <button class="btn" data-rdv>Prendre rendez-vous</button>
+</div>
+
+<dialog id="rdv">
+  <h2>Prendre rendez-vous</h2>
+  <p>Sur le site du salon, ce bouton ouvre le module de réservation en ligne (Planity, Booksy ou autre) : choix de la prestation, de la coiffeuse ou du coiffeur et du créneau.</p>
+  <p>Dans cette démo, vous pouvez appeler le salon.</p>
+  <div class="ligne">
+    <a class="btn" href="tel:+33500000002">Appeler le salon</a>
+    <button class="btn rose" id="fermer">Fermer</button>
+  </div>
+</dialog>
+
+<script>
+const dlg = document.getElementById("rdv");
+document.querySelectorAll("[data-rdv]").forEach(b => b.addEventListener("click", () => dlg.showModal()));
+document.getElementById("fermer").addEventListener("click", () => dlg.close());
+
+const H = {0:null,1:null,2:[540,1140],3:[540,1140],4:[600,1230],5:[540,1140],6:[510,1020]};
+const fmt = m => `${Math.floor(m/60)}h${m%60 ? String(m%60).padStart(2,"0") : ""}`;
+const d = new Date(), j = d.getDay(), min = d.getHours()*60 + d.getMinutes(), h = H[j];
+document.getElementById("statut").textContent =
+  h && min >= h[0] && min < h[1] ? `Ouvert aujourd’hui jusqu’à ${fmt(h[1])}` :
+  h && min < h[0] ? `Ouvre aujourd’hui à ${fmt(h[0])}` : "Fermé pour le moment, réservez en ligne";
+document.querySelector(`#horaires tr[data-j="${j}"]`)?.classList.add("aujourdhui");
+</script>
+</body>
+</html>
